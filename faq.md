@@ -13,6 +13,10 @@ and download the ones you like, straight from the clip.
 
 Yes—GenPlay is free to download and use.
 
+#### Does Gameplay Labs post videos of its own games?
+
+Yes. GenPlay is run by Gameplay Labs, which also makes games. Videos of our own games are always labeled "Posted by the developer." Every video on GenPlay must show real gameplay — no trailers or staged footage.
+
 #### How do I upload gameplay videos?
 
 Select a gameplay video from your phone in the GenPlay app, search for the

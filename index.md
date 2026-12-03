@@ -15,7 +15,7 @@ GenPlay shows you authentic gameplay videos of real games, so you can find your 
 
 # What is GenPlay?
 
-### Mobile game ads and trailers rarely show how a game actually plays. GenPlay fixes that. Watch short clips of real gameplay before you install—no gimmicks, no misleading ads. It's the fastest, most honest way to decide if a game is worth your time.
+### Mobile game ads and trailers rarely show how a game actually plays. GenPlay fixes that. Watch short clips of real gameplay before you install—no gimmicks, no misleading ads. It's a quick way to decide if a game is worth your time.
 
 # How it works
 

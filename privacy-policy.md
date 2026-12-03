@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Privacy Policy
-updated: June 13th 2026
+updated: December 3rd 2026
 description: How GenPlay collects, uses, shares, and protects your personal information.
 ---
 
@@ -43,11 +43,11 @@ We use your personal information only for the purposes described in this Policy.
 
 ### Advertising and Your Choices
 
-The Service is supported by advertising provided through Google AdMob and its advertising partners. To deliver and measure ads, we and these partners may use your Advertising ID (ADID/IDFA) and other device and usage information.
+The Service may show advertising provided through Google AdMob and its advertising partners. The advertising practices described in this Policy, including sharing of the Advertising ID, apply in versions of the app where ads are enabled. To deliver and measure ads, we and these partners may use your Advertising ID (ADID/IDFA) and other device and usage information.
 
 **Personalized advertising.** For users 13 and older, we may show personalized (interest-based) advertising by default, which uses the Advertising ID and other data to make ads more relevant. We limit ad content to a maximum “Teen (T)” content rating.
 
-**Minors and age signals.** Where we identify a user as a minor — including through app-store age signals such as Google Play's Age Signals or Apple's Declared Age Range — and where required by applicable law, we serve only non-personalized advertising and apply child-directed / under-age-of-consent treatment. We do not knowingly use the personal information of children under 13 for advertising.
+**Minors and age signals.** We do not ask for your date of birth. We may receive app-store age signals (such as Google Play's Age Signals) and may use them only to apply age-related restrictions and comply with law. We do not use them for advertising or analytics, do not share them, and do not keep them after the check is complete. We do not knowingly use the personal information of children under 13 for advertising.
 
 Your choices:
 
@@ -77,7 +77,7 @@ We do not sell your personal information for money. Our sharing of identifiers f
 We work with the following service providers, who process data on our behalf or as independent controllers under their own policies:
 
 - **Google:** AdMob (advertising), Google Sign-In (authentication), Firebase Analytics, Firebase Crashlytics, Firebase Performance Monitoring, Firebase Cloud Messaging, and Google Play Age Signals (age assurance). See https://policies.google.com/privacy
-- **Apple:** Sign in with Apple (authentication) and Declared Age Range (age assurance). See https://www.apple.com/legal/privacy/
+- **Apple:** Sign in with Apple (authentication) and Declared Age Range (age assurance, when enabled). See https://www.apple.com/legal/privacy/
 - **Amazon Web Services (AWS):** Cloud hosting and storage.
 
 ### **User-Generated Content and Public Information**
@@ -102,7 +102,7 @@ Parents or legal guardians who believe that their child has provided personal in
 
 Users must not upload personal information of children under 13 (such as photos, videos, names, etc.) to the Services without the explicit and verifiable consent of their parent or legal guardian. This is also prohibited under our Terms of Service.
 
-**Advertising to minors.** Where a user is identified as a minor (including through app-store age signals), and where required by law, we serve only non-personalized advertising and do not knowingly use the personal information of children under 13 for advertising.
+**Advertising to minors.** We do not knowingly use the personal information of children under 13 for advertising.
 
 ### **Your Rights and Choices**
 

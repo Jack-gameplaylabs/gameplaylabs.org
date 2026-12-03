@@ -78,7 +78,7 @@ Note: `_config.yml` sets `permalink: pretty`, so `privacy-policy.md` is publishe
 
 - [x] **Real AdMob publisher ID in `app-ads.txt`** — done 2026-07-14 (`pub-4168186842451542`).
 - [x] Deletion steps in `delete-account.md` — confirmed with the dev partner 2026-07-15 and corrected to the actual flow (Home → Settings → Delete Account → Delete; immediate hard delete, no grace period).
-- [x] DMCA agent registration statement in `dmca.md` and `terms-of-service.md` §7.3 — confirmed accurate by Jack 2026-07-14.
+- [x] DMCA agent registration statement in `dmca.md` and `terms-of-service.md` §8.3 — confirmed accurate by Jack 2026-07-14.
 - [ ] Flip DNS at a time when **no AdMob review or Appodeal application is in flight** — the site may be unreachable for a few hours.
 - [ ] Verify on the staging URL (`<org>.github.io/<repo>/`) first — see below.
 
